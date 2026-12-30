@@ -1,0 +1,33 @@
+# Vercel & local backups / scratch
+.vercel/
+.backup-pre-admin/
+.portfolio-design-reference/
+portfolio-tirumala-admin (1)/
+portfolio-tirumala-admin (1).zip
+output/
+tmp/
+
+# Loose root scratch & duplicate files
+/career.txt
+/script.js
+/styles.css
+/WhatsApp Image*
+/*.jpeg
+/resume.pdf
+/Tirumala_Shrinivas_Naik_Resume.pdf
+/VLSI-Semiconductor-Roadmap.pdf
+/Tirumal*
+/Research Starter Kit V1.pdf
+
+# Environment, dependencies & logs
+.env
+.env.*
+node_modules/
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

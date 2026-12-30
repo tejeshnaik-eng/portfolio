@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Tirumala Shrinivas Naik — From logic to silicon</title>
+  <meta name="description" content="Second-year Electronics and Communication Engineering student at UVCE Bengaluru. Comfortable with C and C++, and learning Python, Verilog, and SystemVerilog. Focused on digital design fundamentals." />
+  <meta name="theme-color" content="#08080a" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="shortcut icon" href="favicon.ico" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- Icons -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2.5"/><rect x="10" y="10" width="4" height="4" rx="1"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></symbol>
+    <symbol id="i-wave" viewBox="0 0 24 24"><path d="M3 16h4V8h5v8h5V8h4"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8.500 7-4.500 5 4.500 5M15.500 7l4.500 5-4.500 5M13.500 5l-3 14"/></symbol>
+    <symbol id="i-branch" viewBox="0 0 24 24"><circle cx="6" cy="5.500" r="2.200"/><circle cx="6" cy="18.500" r="2.200"/><circle cx="18" cy="9" r="2.200"/><path d="M6 7.700v8.600M18 11.200c0 3.600-3.200 4.300-9.500 5.800"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="3.500" y="5" width="17" height="14" rx="3"/><path d="m7.500 10 3 2.500-3 2.500M13 15h4"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="3.500" y="4.500" width="17" height="15" rx="3"/><path d="M8 4.500v15M16 4.500v15M3.500 9.500H8M3.500 14.500H8M16 9.500h4.500M16 14.500h4.500"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="m11 3.500 1.900 5.300L18 10.700l-5.100 1.900L11 18l-1.900-5.400L4 10.700l5.100-1.900z"/><path d="M19 16v4M17 18h4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8.500 7H17v8.500"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3.500" y="5.500" width="17" height="13" rx="3"/><path d="m4.500 8 7.500 5.500L19.500 8"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.500" y="8.500" width="11.500" height="11.500" rx="2.500"/><path d="M15.500 8.500V7A2.500 2.500 0 0 0 13 4.500H7A2.500 2.500 0 0 0 4.500 7v6A2.500 2.500 0 0 0 7 15.500h1.500"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.500 10.900c.6.500 1 1.200 1 2V17h5v-1.100c0-.8.4-1.500 1-2A6 6 0 0 0 12 3z"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3.500"/><path d="M8 12h2l1.500-3 2 6L15 12h1"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5 7 21l5-2.5L17 21l-1.5-7.5"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  </defs>
+</svg>
+
+<div class="ambient" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i></div>
+<div class="dotgrid" aria-hidden="true"></div>
+
+<!-- ═══════════ Nav ═══════════ -->
+<header class="nav-wrap">
+  <nav class="nav glass glass--dark pill" data-glass="clear" data-bezel="16" data-blur="10" data-saturate="1.2" data-brightness="0.9" data-refract="14" aria-label="Main">
+    <a class="brand" href="#top" aria-label="Home"><span class="brand__mark" id="nav-initials">TN</span></a>
+    <div class="nav__links">
+      <a href="#skills">Focus</a>
+      <a href="#projects">Builds</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#academics">Academics</a>
+      <a href="#learning">Roadmap</a>
+    </div>
+    <a class="btn btn--neutral btn--sm nav__resume" id="nav-resume" href="#" target="_blank" rel="noopener"><svg class="icon icon--sm"><use href="#i-download"/></svg><span>Resume</span></a>
+    <a class="btn btn--primary" href="#contact">Let's connect</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ═══════════ Hero ═══════════ -->
+  <section class="hero" id="top" data-section="hero">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <span class="eyebrow"><svg class="icon icon--sm"><use href="#i-sparkle"/></svg><span id="hero-badge">2nd-year ECE student · UVCE Bengaluru</span></span>
+        <h1 id="hero-headline">From logic<br /><span class="dim">to silicon.</span></h1>
+        <p class="lede" id="hero-subtitle"></p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" id="hero-primary-cta" href="#certificates">View Certificates</a>
+          <a class="btn btn--neutral" id="hero-resume-cta" href="#" target="_blank" rel="noopener"><svg class="icon icon--sm"><use href="#i-download"/></svg>Download Resume</a>
+          <a class="btn btn--neutral" id="hero-github-cta" href="#" target="_blank" rel="noopener">GitHub<svg class="icon icon--sm"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <div class="term glass" data-glass="thick" data-blur="20" data-bezel="28" data-refract="14" role="img" aria-label="Illustrative digital design terminal commands">
+          <div class="term__bar"><span id="term-title">illustrative commands · digital design</span><span id="term-path">~/lab</span></div>
+          <div class="term__body" id="term"></div>
+        </div>
+        <div class="now-chip glass glass--dark pill" data-glass="clear" data-bezel="18" data-blur="10" data-saturate="1.2" data-brightness="0.9" data-refract="14">
+          <span class="now-chip__ico"><svg class="icon icon--sm"><use href="#i-bulb"/></svg></span>
+          <span><small id="now-label">Learning right now</small><b id="now-text">Digital design · learning</b></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true" data-section="marquee">
+    <div class="marquee__track" id="marquee"></div>
+  </div>
+
+  <!-- ═══════════ Engineering Focus (Skills) ═══════════ -->
+  <section class="block" id="skills" data-section="skills">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow"><svg class="icon icon--sm"><use href="#i-cpu"/></svg><span id="skills-eyebrow">Engineering focus</span></span>
+        <h2 class="h2" id="skills-title">A growing toolbox.<br /><span class="dim">Grounded in fundamentals.</span></h2>
+        <p class="lede" id="skills-lede"></p>
+      </div>
+      <div class="bento" id="skills-bento"></div>
+    </div>
+  </section>
+
+  <section class="block widget-slot" id="widgets-above-builds" hidden><div class="wrap"><div class="bento" data-widget-slot="above-builds"></div></div></section>
+
+  <!-- ═══════════ Builds (Projects & On the bench) ═══════════ -->
+  <section class="block" id="projects" data-section="builds">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow"><svg class="icon icon--sm"><use href="#i-terminal"/></svg><span id="builds-eyebrow">Builds</span></span>
+        <h2 class="h2" id="builds-title">Things I've built<br /><span class="dim">and what I'm building next.</span></h2>
+        <p class="lede" id="builds-lede"></p>
+      </div>
+
+      <div class="projects" id="projects-list"></div>
+
+      <h3 class="bench-title reveal" id="bench-heading">On the bench <small>Planned, not started</small></h3>
+      <div class="bench" id="bench-list"></div>
+    </div>
+  </section>
+
+  <section class="block widget-slot" id="widgets-below-builds" hidden><div class="wrap"><div class="bento" data-widget-slot="below-builds"></div></div></section>
+
+  <!-- ═══════════ Certificates ═══════════ -->
+  <section class="block" id="certificates" data-section="certificates">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow"><svg class="icon icon--sm"><use href="#i-award"/></svg><span id="certs-eyebrow">Certificates</span></span>
+        <h2 class="h2" id="certs-title">Coursework<br /><span class="dim">and hackathon</span></h2>
+        <p class="lede" id="certs-lede"></p>
+      </div>
+      <div class="certs" id="certs-list"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════ Academics ═══════════ -->
+  <section class="block" id="academics" data-section="academics">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow"><svg class="icon icon--sm"><use href="#i-book"/></svg><span id="acad-eyebrow">Education &amp; Background</span></span>
+        <h2 class="h2" id="acad-title">UVCE<br /><span class="dim">Bengaluru</span></h2>
+        <p class="lede" id="acad-lede"></p>
+      </div>
+      <div class="acad-grid" id="acad-grid"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════ Roadmap ═══════════ -->
+  <section class="block" id="learning" data-section="roadmap">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow"><svg class="icon icon--sm"><use href="#i-bulb"/></svg><span id="roadmap-eyebrow">Roadmap (not started)</span></span>
+        <h2 class="h2" id="roadmap-title">Learning roadmap.<br /><span class="dim">Planned, not started.</span></h2>
+        <p class="lede" id="roadmap-lede"></p>
+      </div>
+      <div class="roadmap" id="roadmap-grid"></div>
+    </div>
+  </section>
+
+  <section class="block widget-slot" id="widgets-above-contact" hidden><div class="wrap"><div class="bento" data-widget-slot="above-contact"></div></div></section>
+
+  <!-- ═══════════ Contact ═══════════ -->
+  <section class="block contact-wrap" id="contact" data-section="contact">
+    <div class="wrap">
+      <div class="contact glass" data-glass="thick" data-blur="18" data-bezel="30" data-refract="14">
+        <h2 id="contact-heading">Let's<br /><span class="dim">connect.</span></h2>
+        <p id="contact-subtitle"></p>
+        <div class="contact__row">
+          <a class="btn btn--primary" id="contact-email" href="#"><svg class="icon icon--sm"><use href="#i-mail"/></svg>Email me</a>
+          <button class="btn btn--neutral" id="copy-email" type="button"><svg class="icon icon--sm"><use href="#i-copy"/></svg><span>Copy email</span></button>
+          <a class="btn btn--neutral" id="contact-resume" href="#" target="_blank" rel="noopener"><svg class="icon icon--sm"><use href="#i-download"/></svg>Resume</a>
+          <a class="btn btn--neutral" id="contact-github" href="#" target="_blank" rel="noopener">GitHub<svg class="icon icon--sm"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--neutral" id="contact-linkedin" href="#" target="_blank" rel="noopener">LinkedIn<svg class="icon icon--sm"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span id="footer-left">© 2026 Tirumala Shrinivas Naik · UVCE Bengaluru</span>
+    <span class="foot__right">
+      <span id="footer-right">Electronics &amp; Communication Engineering undergraduate</span>
+      <a class="foot__admin" href="admin.html" title="Owner Admin Dashboard"><svg class="icon icon--sm"><use href="#i-lock"/></svg>Owner Admin</a>
+    </span>
+  </div>
+</footer>
+
+<script src="js/portfolio-data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/glass.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

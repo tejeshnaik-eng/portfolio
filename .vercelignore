@@ -1,0 +1,23 @@
+# Ignore local reference and scratch directories
+.portfolio-design-reference/
+.backup-pre-admin/
+portfolio-tirumala-admin (1)/
+portfolio-tirumala-admin (1).zip
+output/
+tmp/
+
+# Ignore loose root scratch files
+/career.txt
+/script.js
+/styles.css
+/WhatsApp Image*
+/*.jpeg
+
+# Ignore root loose PDF duplicates
+/resume.pdf
+/Tirumala_Shrinivas_Naik_Resume.pdf
+/VLSI-Semiconductor-Roadmap.pdf
+/Tirumal*
+
+# Always ensure assets are included
+!assets/**
