@@ -1,13 +1,19 @@
-# Tirumala Shrinivas Naik — Portfolio
+# Tirumala Shrinivas Naik — Portfolio & Owner Admin
 
-Personal portfolio and owner admin dashboard for **Tirumala Shrinivas Naik**, 2nd-year ECE student at UVCE Bengaluru.
+Personal engineering portfolio and integrated **Owner Admin Dashboard** for **Tirumala Shrinivas Naik** (2nd-year ECE student at UVCE Bengaluru).
 
-Live site: [tirumala-portfolio.vercel.app](https://tirumala-portfolio.vercel.app/)
+## Live Links
 
-## Pages
+- **Public Portfolio:** [tirumala-portfolio.vercel.app](https://tirumala-portfolio.vercel.app/)
+- **Owner Admin Dashboard:** [tirumala-portfolio.vercel.app/admin](https://tirumala-portfolio.vercel.app/admin) (also linked as **Owner Admin** in the footer)
+- **GitHub Repository:** [github.com/tejeshnaik-eng/portfolio](https://github.com/tejeshnaik-eng/portfolio)
 
-- `index.html` — Public portfolio (renders from `js/portfolio-data.js` and local edits)
-- `admin.html` (`/admin`) — Passcode-protected Owner Admin Dashboard
+## Features & Dynamic Content Management
+
+- **Dynamic Rendering (`index.html` + `js/main.js`):** Renders profile, hero, skills bento, builds, certificates, academics, roadmap, contact, and custom widgets from `PortfolioStore`.
+- **Passcode-Protected Admin (`admin.html` + `js/admin.js`):** Prompts for the owner passcode on every visit/refresh and supports editing all sections, toggling section visibility, and creating custom HTML/CSS/JS widgets.
+- **Real-Time Sync & Live Preview:** Edits update the built-in side-by-side preview immediately via `postMessage` and persist to `localStorage` across tabs via **Save changes**.
+- **Publishing (`js/store.js`):** Export an updated `js/portfolio-data.js` or commit directly to GitHub from **Publish & Security** to trigger a Vercel redeploy.
 
 ## Local Preview
 
@@ -15,7 +21,7 @@ Live site: [tirumala-portfolio.vercel.app](https://tirumala-portfolio.vercel.app
 python -m http.server 8000
 ```
 
-Open `http://localhost:8000` (or `http://localhost:8000/admin`).
+Open `http://localhost:8000` for the portfolio or `http://localhost:8000/admin.html` for the admin dashboard.
 
 ## Structure
 
@@ -23,7 +29,8 @@ Open `http://localhost:8000` (or `http://localhost:8000/admin`).
 index.html              Public portfolio
 admin.html              Owner Admin Dashboard
 css/                    Stylesheets (style.css, admin.css)
-js/                     Portfolio data, store, renderer, and admin controller
+js/                     Portfolio data, store, glass renderer, and admin controller
 assets/                 Fonts, icons, images, resume, and certificate PDFs
+screenshots/            Submission screenshots (admin CMS & live updates)
 vercel.json             Vercel routing and cache headers
 ```
